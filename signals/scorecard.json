@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "method": "Chấm bằng giá mở cửa ngày thực thi so với giá đóng cửa gần nhất. BUY đúng khi giá tăng; SELL đúng khi giá giảm sau khi thoát (tránh được phần giảm tiếp). Dưới 10 phiên = đang theo dõi.",
   "n_orders": 1,
   "n_settled": 1,
@@ -18,7 +18,7 @@
       "fill_date": "2026-09-07",
       "fill_price": 39.81,
       "last_price": 36.35,
-      "days_held": 74,
+      "days_held": 75,
       "return_pct": 9.52,
       "status": "correct"
     }
